@@ -4,6 +4,23 @@
 
 This repository holds documentation and issue tracking for Genie Player. The application source code is not published here.
 
+<p align="center">
+  <img src="assets/images/genie-player-icon.png" alt="Genie Player icon" width="96" height="96" />
+</p>
+
+## Screenshots
+
+![Live TV playback](assets/images/genie-live.png)
+
+![Channel list](assets/images/genie-channels.png)
+
+![Movies](assets/images/genie-movies.png)
+
+![Series detail](assets/images/genie-series-detail.png)
+
+![Episodes](assets/images/genie-episodes.png)
+
+
 - Product page: https://agatearch.com/genie-player/
 - Privacy policy: https://agatearch.com/genie-player/privacy/
 
