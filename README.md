@@ -70,4 +70,4 @@ Bugs, feature requests, and support: GeniePlayer@AgateArch.com
 
 ## About
 
-Genie Player is published by [Agate Arch Technologies LLC](https://agatearch.com/), a software studio in Spokane, Washington. © Agate Arch Technologies LLC. All rights reserved. M3U and Xtream Codes are used here to describe compatible playlist and portal formats.
+Genie Player is published by [Agate Arch Technologies LLC](https://agatearch.com/), a software studio. © Agate Arch Technologies LLC. All rights reserved. M3U and Xtream Codes are used here to describe compatible playlist and portal formats.
