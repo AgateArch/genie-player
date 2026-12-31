@@ -2,7 +2,7 @@
 
 **Genie Player** is a free IPTV media player by Agate Arch Technologies for Android, Android TV, iPhone, iPad, Apple TV, macOS, and Windows. It plays live TV, series, and movies from an M3U playlist or Xtream Codes provider that you add yourself.
 
-This repository holds documentation and issue tracking for Genie Player. The application source code is not published here.
+This repository holds documentation for Genie Player. The application source code is not published here. Development happens on GitLab, not on GitHub.
 
 <p align="center">
   <img src="assets/images/genie-player-icon.png" alt="Genie Player icon" width="96" height="96" />
@@ -66,8 +66,10 @@ No. This is Genie Player, the IPTV media player by Agate Arch Technologies LLC.
 
 ## Support and feedback
 
-- Bugs and feature requests: open an [issue](https://github.com/AgateArch/genie-player/issues)
-- Private support: GeniePlayer@AgateArch.com
+GitHub issues are turned off for this repository. Please do not file bugs or feature requests here.
+
+- Development project: [gitlab.com/software-genie/genieplayer](https://gitlab.com/software-genie/genieplayer)
+- Bugs, feature requests, and private support: GeniePlayer@AgateArch.com
 
 ## About
 
